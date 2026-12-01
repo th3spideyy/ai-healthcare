@@ -1,3 +1,4 @@
+
 # MediCare AI — AI Healthcare Assistant
 
 A secure, modern, full-stack AI-powered healthcare companion and personal health management platform. Built with **Streamlit** (incorporating a Canva design system), **FastAPI**, **PostgreSQL 16** with **pgvector**, **Groq LPU Inference**, and **PyMuPDF**.
@@ -255,3 +256,6 @@ python -m pytest backend/tests/test_db.py -v
   * 40 unit and integration tests passing with 100% success rate.
 * **Streamlit UI Prototype (Phase 2 Completed):**
   * 12 Canva-aligned pages featuring vitals cards, 7-day wellness chart, medication dose cycles, interactive appointments calendar, and medical reports analysis.
+
+# ai-healthcare
+
